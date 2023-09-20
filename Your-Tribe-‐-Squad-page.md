@@ -12,9 +12,12 @@ Hieronder zie je verschillende beelden van inspiratie die we hebben gevonden:
 We hebben elk 8 schetsen gemaakt waar we verschillende manieren van een overzichtspagina laten zien.
 
 **Zoë** 
-<img width="560" alt="Zoe" src="https://github.com/Lmikkers/your-tribe-squad-page/assets/144004461/3f17dd55-d45c-4707-ac46-3d970b026fa0">
+
+<img width="760" alt="Zoe" src="https://github.com/Lmikkers/your-tribe-squad-page/assets/144004461/3f17dd55-d45c-4707-ac46-3d970b026fa0">
+
 **Larissa** 
-<img width="560" alt="Zoe" src="https://github.com/Lmikkers/your-tribe-squad-page/assets/94455811/d4103cbc-e0d6-400a-8fda-fbfe763f5b1e">
+
+<img width="760" alt="Zoe" src="https://github.com/Lmikkers/your-tribe-squad-page/assets/94455811/d4103cbc-e0d6-400a-8fda-fbfe763f5b1e">
 
 ## ✏️💻Gezamenlijke schetsen
 We hebben onze 8 schetsen vergeleken en hebben daarvan eentje gekozen wat ons goed lijkt als globaal ontwerp. Hieronder zie je verschillende ontwerpen van ons die we daarop hebben gebaseerd. 
