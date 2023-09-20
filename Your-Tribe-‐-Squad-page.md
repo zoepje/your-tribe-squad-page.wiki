@@ -63,3 +63,7 @@ Meer uitleg bij de code geven, comments erbij zetten. En eerder beginnen met doc
 
 Larissa:
 Wat beter bereikbaar zijn en communiceren dat je ziek bent.
+
+
+##
+
