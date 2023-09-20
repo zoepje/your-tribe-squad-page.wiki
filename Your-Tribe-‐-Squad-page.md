@@ -33,9 +33,33 @@ We hebben onze 8 schetsen vergeleken en hebben daarvan eentje gekozen wat ons go
 ## Kampvuur reflectie
 Met onze squad hebben we een kampvuur sessie gehouden, samen terug gekeken op ons gedrag, ervaringen en ons werk. Daarbij hebben we elkaar ook feedback gegeven.
 
-### Ronde 1
-1. Hoe ging de samenwerking?
+### Ronde 1: Teamvragen
+**1. Hoe ging de samenwerking?**
 Onze samenwerking liep voorspoedig, we werkten goed samen en overlegde veel en daardoor verbeterde we ons zelf en ons werk.
 
-2. Hebben we de doelen behaald die in ons teamcanvas staan?
+**2. Hebben we de doelen behaald die in ons teamcanvas staan?**
 Onze doelen van ons teamcanvas waren: Samenwerken in een team en een mooie en werkende website maken. We hebben beide doelen behaald. De website werkt en ziet er redelijk goed uit, alleen zijn wij als squad nog niet zo goed in designen. We gaan nog een keer kijken naar ons design en kijken we hoe we ons design kunnen verbeteren.
+
+**3. Wat zouden we de volgende keer beter willen doen als team?
+Eerst een mobiel design maken en daarmee beginnen met coderen, dit zodat het responsive maken van de website makkelijker wordt. En we hielden ons te strak aan ons eerste design, we kunnen de volgende keer beter iteratief werken. 
+
+### Ronde 2: Feedback aan teamleden
+**1. Wat ging er goed?
+Sijno:
+Overlegd en communiceert fijn en houd rekening met de teamgenoten. Kan goed met feedback omgaan en verwerkt dit dan ook goed. Fijn om mee samen te werken.
+
+Zoë:
+Neemt goed de leidende rol en communiceert daarbij erg fijn, ook geeft Zoë erg fijne feedback en kijkt ze waar iedereen mee bezig is.
+
+Larissa:
+Doet der taken goed, zoals de Wiki bijhouden. Larissa had zelf ook een design gemaakt toen ze ziek was en daar konden wij als team wat puntjes van pakken voor de squad page.
+
+**2. Wat kan er beter?
+Sijno:
+Kan wat meer uitleg geven bij zijn code, comments.
+
+Zoë:
+Meer uitleg bij de code geven, comments erbij zetten. En eerder beginnen met documenteren.
+
+Larissa:
+Wat beter bereikbaar zijn en communiceren dat je ziek bent.
