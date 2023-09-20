@@ -40,11 +40,11 @@ Onze samenwerking liep voorspoedig, we werkten goed samen en overlegde veel en d
 **2. Hebben we de doelen behaald die in ons teamcanvas staan?**
 Onze doelen van ons teamcanvas waren: Samenwerken in een team en een mooie en werkende website maken. We hebben beide doelen behaald. De website werkt en ziet er redelijk goed uit, alleen zijn wij als squad nog niet zo goed in designen. We gaan nog een keer kijken naar ons design en kijken we hoe we ons design kunnen verbeteren.
 
-**3. Wat zouden we de volgende keer beter willen doen als team?
+3. Wat zouden we de volgende keer beter willen doen als team?
 Eerst een mobiel design maken en daarmee beginnen met coderen, dit zodat het responsive maken van de website makkelijker wordt. En we hielden ons te strak aan ons eerste design, we kunnen de volgende keer beter iteratief werken. 
 
 ### Ronde 2: Feedback aan teamleden
-**1. Wat ging er goed?
+1. Wat ging er goed?
 Sijno:
 Overlegd en communiceert fijn en houd rekening met de teamgenoten. Kan goed met feedback omgaan en verwerkt dit dan ook goed. Fijn om mee samen te werken.
 
@@ -54,7 +54,7 @@ Neemt goed de leidende rol en communiceert daarbij erg fijn, ook geeft Zoë erg 
 Larissa:
 Doet der taken goed, zoals de Wiki bijhouden. Larissa had zelf ook een design gemaakt toen ze ziek was en daar konden wij als team wat puntjes van pakken voor de squad page.
 
-**2. Wat kan er beter?
+2. Wat kan er beter?
 Sijno:
 Kan wat meer uitleg geven bij zijn code, comments.
 
