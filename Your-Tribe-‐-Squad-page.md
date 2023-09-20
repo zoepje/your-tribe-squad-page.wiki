@@ -1,4 +1,4 @@
-## Team canvas
+## 👥 Team canvas
 Met ons team hebben we een teamcanvas ingevuld, we hebben daarbij gekeken naar wat wij belangrijk vinden en wat we willen bereiken.
 
 ![image](https://github.com/Lmikkers/your-tribe-squad-page/assets/94455811/b4b350e7-0fa7-419d-80c1-bf0ed99f125a)
@@ -6,7 +6,7 @@ Met ons team hebben we een teamcanvas ingevuld, we hebben daarbij gekeken naar w
 ## Inspiratie zoeken
 Hieronder zie je verschillende beelden van inspiratie die we hebben gevonden:
 
-## Schetsen
+## 🖍️ Schetsen
 We hebben elk 8 schetsen gemaakt waar we verschillende manieren van een overzichtspagina laten zien.
 
 **Larissa**
@@ -30,7 +30,7 @@ We hebben onze 8 schetsen vergeleken en hebben daarvan eentje gekozen wat ons go
 <img width="637" alt="Screenshot 2023-09-13 at 11 04 39 AM" src="https://github.com/Lmikkers/your-tribe-squad-page/assets/144004461/2a0b7e16-f906-4d2d-8e07-ebef63291c48">
 
 
-## Kampvuur reflectie
+## 🔥 Kampvuur reflectie
 Met onze squad hebben we een kampvuur sessie gehouden, samen terug gekeken op ons gedrag, ervaringen en ons werk. Daarbij hebben we elkaar ook feedback gegeven.
 
 ### Ronde 1: Teamvragen
