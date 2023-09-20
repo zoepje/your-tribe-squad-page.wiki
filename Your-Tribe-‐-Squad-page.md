@@ -44,7 +44,7 @@ Onze doelen van ons teamcanvas waren: Samenwerken in een team en een mooie en we
 Eerst een mobiel design maken en daarmee beginnen met coderen, dit zodat het responsive maken van de website makkelijker wordt. En we hielden ons te strak aan ons eerste design, we kunnen de volgende keer beter iteratief werken. 
 
 ### Ronde 2: Feedback aan teamleden
-**** 1. Wat ging er goed?
+1. Wat ging er goed?
 Sijno:
 Overlegd en communiceert fijn en houd rekening met de teamgenoten. Kan goed met feedback omgaan en verwerkt dit dan ook goed. Fijn om mee samen te werken.
 
@@ -54,7 +54,7 @@ Neemt goed de leidende rol en communiceert daarbij erg fijn, ook geeft Zoë erg 
 Larissa:
 Doet der taken goed, zoals de Wiki bijhouden. Larissa had zelf ook een design gemaakt toen ze ziek was en daar konden wij als team wat puntjes van pakken voor de squad page.
 
-****2. Wat kan er beter?
+2. Wat kan er beter?
 Sijno:
 Kan wat meer uitleg geven bij zijn code, comments.
 
