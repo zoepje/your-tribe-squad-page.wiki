@@ -102,7 +102,7 @@ Eerst een mobiel design maken en daarmee beginnen met coderen, dit zodat het res
 ### Ronde 2: Feedback aan teamleden
 1. Wat ging er goed?
 
-Sijno:
+Seijno:
 Overlegd en communiceert fijn en houd rekening met de teamgenoten. Kan goed met feedback omgaan en verwerkt dit dan ook goed. Fijn om mee samen te werken.
 
 Zoë:
