@@ -135,6 +135,7 @@ We hebben een paar hovers in onze code toegevoegd, die hebben we hieronder uitge
 <img width="660" alt="image" src="https://github.com/zoepje/your-tribe-squad-page/assets/94455811/f9a96688-bdc3-4402-aa04-517bf7eff712">
 
 ## Bouwen
+### Menu
 **HTML**
 
 Hier onder zie je de HTML code voor ons menu waarin we linkjes hebben naar kopjes in onze site. 
@@ -253,11 +254,183 @@ Het menu hebben we op een andere plek in onze mobile versie dit doen we aan de h
 }
 
 ```
+### Articles
+**HTML**
 
-Het menu verandert van kleur met darkmode, dit hebben we gedaan met behulp van deze media query.
+Hier onder zie je hoe we perpersoon een article hebben aangemaakt met daar in secties.
+```
+
+                <article>
+                    <section class="image">
+                        <a href="https://seijno.github.io/portfolio">
+                            <img src="assets/pgs/seijno.png" alt="Seijno">
+                        </a>
+                    </section>
+
+
+                    <section>
+                        <h3>Seijno</h3>
+                        <p>Pokemon GO Squad</p>
+
+
+                        <a class="button" target="_blank" href="https://seijno.github.io/portfolio">Meer</a>
+                    </section>
+                </article>
+
+```
+**CSS**
+
+Hier onder zie je hoe we de layout van de artikelen hebben gemaakt in CSS
+```
+
+article {
+    display: flex; 
+    flex-direction: row;/* dit samen met display flex zorgt ervoor dat de image en section naast elkaar komen te staan */
+    background: linear-gradient(20deg, lightpink , #dbf4ac);
+    height: 50vh;
+}
+
+
+article section {
+    width: 100%;
+    padding: 2em;
+    position: relative;
+}
+
+
+article section.image {
+    width: 40%;
+    padding: 0;
+}
+
+
+article section a.button {
+    background: black;
+    color: white;
+    position: absolute;
+    bottom: 2em;
+    padding: 1em 2em;
+    right: 2em;
+    transition: 400ms;
+    text-decoration: none; /* zorgt ervoor dat er geen streep onderstaat */
+        border-radius: 2em;
+        text-align: center;
+        letter-spacing: 2px;
+}
+
+
+/* wanneer je over de button hoverd wordt hij wit met zwarte text*/
+article section a.button:hover {
+    background: white;
+    color: black;
+    position: absolute;
+    transition: 0.75s;
+}
+
+```
+
+Hier onder zie je hoe we ervoor hebben gezorgt dat de odd articles een omgedaaide layout hebben.
+
+```
+
+    /* ODD ITEM DRAAIT FOTO EN CONTENT OM */
+    article:nth-child(odd) {
+        rotate: 180deg;
+        background: linear-gradient(200deg, rgb(182, 255, 198) ,rgb(253, 92, 92));
+    }
+    
+    article:nth-child(odd) section {
+        rotate: 180deg;
+        text-align: right;
+    }
+    
+    article:nth-child(odd) section a.button {
+        left: 2em;
+        right: unset;
+    }
+
+```
+
+Hier onder hebben we een media query gebruikt om de layout te veranderen op mobile versie
+```
+
+@media only screen and (max-width: 600px) {
+    article {
+        padding: 1em;
+        display: flex;
+        flex-direction: column; /*zort ervoor dat de image en section onderelkaar komen te staan in de article*/
+        height: auto;
+        align-items: center;
+    }
+
+
+    article section {
+        width: 80%;
+        padding: 2em;
+        position: relative;
+        text-align: center;
+    }
+    
+    article section.image img {
+        width: 100%;
+        height: 25vh;
+        object-fit: cover;
+    }
+    
+    article section.image a {
+        pointer-events: none;
+    }
+    
+    /* maakt de button smalller en centreert het */
+    article section a.button {
+        position: relative;
+        top: 1em;
+        right: 0;
+        padding: 0.5em 2em;
+    }
+    
+    article section a.button:hover {
+        position: relative; 
+    }
+
+
+    /* zorgt ervoor dat de oneven articles een andere kleur hebben */
+    article:nth-child(odd) {
+        background: linear-gradient(20deg, rgb(182, 255, 198) ,rgb(253, 92, 92));
+    }
+}
+
+```
+
+### Darkmode
+We hebben met een media querie in css een darkmode gemaakt die luistert naar de preferance van het apperaat.
 ```
 
 @media (prefers-color-scheme: dark) {
+    body{
+      background: rgb(70, 0, 70);
+    }
+    header img{
+        background-color: #7f00b9;
+    }
+
+
+    article{
+        background: linear-gradient(20deg, rgb(27, 1, 88) ,rgb(117, 0, 146));
+    }
+
+
+    article:nth-child(odd){
+        background: linear-gradient(20deg, rgb(26, 2, 134) ,rgb(16, 0, 87));
+    }
+
+
+    .container{
+        background-color: #7f00b9;
+        color: ghostwhite;
+    }
+
+
     .menu{
         background: #8800c88a;
     }
@@ -269,6 +442,7 @@ Het menu verandert van kleur met darkmode, dit hebben we gedaan met behulp van d
 }
 
 ```
+
 
 ## Reflextie
 ### Zoë 
