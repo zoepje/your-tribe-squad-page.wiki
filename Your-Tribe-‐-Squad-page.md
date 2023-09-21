@@ -14,7 +14,7 @@ Voor ons opdracht zijn we door de development-lifecycle gegaan. Je ziet in onze 
 * [Schetsen](https://github.com/zoepje/your-tribe-squad-page/wiki/Your-Tribe-%E2%80%90-Squad-page#%EF%B8%8F-schetsen)
 * [Testen](https://github.com/zoepje/your-tribe-squad-page/wiki/Your-Tribe-%E2%80%90-Squad-page#-testfase)
 * [Issues](https://github.com/zoepje/your-tribe-squad-page/wiki/Your-Tribe-%E2%80%90-Squad-page#issues)
-* Analyseren
+* [Analyseren](https://github.com/zoepje/your-tribe-squad-page/wiki/Your-Tribe-%E2%80%90-Squad-page#analyse)
 * Bouwen
 * Integreren
 
