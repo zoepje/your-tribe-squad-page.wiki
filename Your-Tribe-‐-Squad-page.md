@@ -74,6 +74,7 @@ Wat beter bereikbaar zijn en communiceren dat je ziek bent.
 
 
 ##  Breakdown schets met CSS pseudo-code
+We hebben een paar hovers in onze code toegevoegd, die hebben we hieronder uitgewerkt d.m.v. een breakdown schets
 <img width="760" alt="image" src="https://github.com/zoepje/your-tribe-squad-page/assets/94455811/f9a96688-bdc3-4402-aa04-517bf7eff712">
 
 
