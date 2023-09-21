@@ -35,14 +35,14 @@ We hebben elk 8 schetsen gemaakt waar we verschillende manieren van een overzich
 
 
 
-## ✏️💻Gezamenlijke schetsen
+### ✏️💻Gezamenlijke schetsen
 We hebben onze 8 schetsen vergeleken en hebben daarvan eentje gekozen wat ons goed lijkt als globaal ontwerp. Hieronder zie je verschillende ontwerpen van ons die we daarop hebben gebaseerd. 
 
 <img width="360" src="https://github.com/Lmikkers/your-tribe-squad-page/assets/94455811/955d179e-6ce6-4f01-b1c8-bf0d3ed1ceef">
 <img width="360" src="https://github.com/Lmikkers/your-tribe-squad-page/assets/94455811/ccebf65f-8172-464e-8a84-225ad0ee71aa">
 <img width="360" src="https://github.com/Lmikkers/your-tribe-squad-page/assets/94455811/c5e4ee18-f9d3-4d29-b468-33cc8e1dfe68">
 
-## ✏️💻 Breakdown schets
+### ✏️💻 Breakdown schets
 <img width="360" src="https://github.com/Lmikkers/your-tribe-squad-page/assets/94455811/91a3f39f-1aec-46fe-a059-763d0d9cdcbc">
 <img width="360" src="https://github.com/Lmikkers/your-tribe-squad-page/assets/94455811/3924bef0-9fe7-4951-805b-f199cac1ac46">
 <img width="360" src="https://github.com/Lmikkers/your-tribe-squad-page/assets/94455811/21f54b87-494a-4fec-af32-2bf47ee27c81">
@@ -50,7 +50,7 @@ We hebben onze 8 schetsen vergeleken en hebben daarvan eentje gekozen wat ons go
 ## 💻📱 Testfase
 We hebben onze website getest en daaruit kwam dat onze site niet goed werkt voor mobiel. We moesten de site nog responsive maken. Na onze testfase zijn we begonnen met het maken van een breakdown schets voor mobiel. Hierdoor kregen we een beter beeld hoe we dit in de code kunnen verwerken.
 
-## ✏️📱 Breakdown schets Mobiel
+### ✏️📱 Breakdown schets Mobiel
 <img width="760" alt="Screenshot 2023-09-13 at 11 04 39 AM" src="https://github.com/Lmikkers/your-tribe-squad-page/assets/144004461/2a0b7e16-f906-4d2d-8e07-ebef63291c48">
 
 
