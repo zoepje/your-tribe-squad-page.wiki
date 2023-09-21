@@ -1,3 +1,5 @@
+Linkje naar onze Squad page: [https://zoepje.github.io/your-tribe-squad-page](https://zoepje.github.io/your-tribe-squad-page)
+
 ## 👥 Team canvas
 Met ons team hebben we een teamcanvas ingevuld, we hebben daarbij gekeken naar wat wij belangrijk vinden en wat we willen bereiken.
 
