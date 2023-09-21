@@ -60,6 +60,24 @@ We hebben onze 8 schetsen vergeleken en hebben daarvan eentje gekozen wat ons go
 ## 💻📱 Testfase
 We hebben onze website getest en daaruit kwam dat onze site niet goed werkt voor mobiel. We moesten de site nog responsive maken. Na onze testfase zijn we begonnen met het maken van een breakdown schets voor mobiel. Hierdoor kregen we een beter beeld hoe we dit in de code kunnen verwerken.
 
+### Analyse
+Na onze testfase hebben we nog eens goed gekeken naar onze website, kijken of alles werkt, kunnen we nog wat verbeteren? Responsive was dus een puntje dat bleek uit de testfase, dus hebben dit opgelost d.m.v. media query hieronder zie je een klein voorbeeld:
+
+'@media only screen and (max-width: 600px) {
+    
+    article section.image img {
+        width: 100%;
+        height: 25vh;
+        object-fit: cover;
+    }
+    article section {
+        width: 80%;
+        padding: 2em;
+        position: relative;
+        text-align: center;
+    }
+}'
+
 ### ✏️📱 Breakdown schets Mobiel
 <img width="760" alt="Screenshot 2023-09-13 at 11 04 39 AM" src="https://github.com/Lmikkers/your-tribe-squad-page/assets/144004461/2a0b7e16-f906-4d2d-8e07-ebef63291c48">
 
