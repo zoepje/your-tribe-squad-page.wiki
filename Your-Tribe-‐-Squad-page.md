@@ -14,7 +14,7 @@ Met ons team hebben we een teamcanvas ingevuld, we hebben daarbij gekeken naar w
 <img width="760" src="https://github.com/Lmikkers/your-tribe-squad-page/assets/94455811/b4b350e7-0fa7-419d-80c1-bf0ed99f125a">
 
 ## 🎨 Inspiratie zoeken
-Hieronder zie je verschillende beelden van inspiratie die we hebben gevonden:
+Hieronder zie je verschillende beelden van inspiratie die we hebben gevonden. We hebben veel inspiratie gevonden van Pinterest. 
 
 <img width="760" src="https://github.com/zoepje/your-tribe-squad-page/assets/94455811/a74ea13a-21fb-4df0-a291-f3706e736df1">
 <img width="760" src="https://github.com/zoepje/your-tribe-squad-page/assets/94455811/8fc2c254-d38d-4488-8237-4b507789b81c">
@@ -28,7 +28,12 @@ We hebben elk 8 schetsen gemaakt waar we verschillende manieren van een overzich
 
 
 **Larissa** 
-<img width="760" alt="Zoe" src="https://github.com/Lmikkers/your-tribe-squad-page/assets/94455811/d4103cbc-e0d6-400a-8fda-fbfe763f5b1e">
+<img width="760" alt="Larissa" src="https://github.com/Lmikkers/your-tribe-squad-page/assets/94455811/d4103cbc-e0d6-400a-8fda-fbfe763f5b1e">
+
+**Seijno**
+<img width="760" alt="Seijno" src="https://github.com/zoepje/your-tribe-squad-page/assets/94455811/41d3ac97-2eec-4a60-92d6-099d48f3a389">
+
+
 
 ## ✏️💻Gezamenlijke schetsen
 We hebben onze 8 schetsen vergeleken en hebben daarvan eentje gekozen wat ons goed lijkt als globaal ontwerp. Hieronder zie je verschillende ontwerpen van ons die we daarop hebben gebaseerd. 
