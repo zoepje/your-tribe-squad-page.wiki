@@ -136,6 +136,7 @@ We hebben een paar hovers in onze code toegevoegd, die hebben we hieronder uitge
 
 ## Bouwen
 **HTML**
+
 Hier onder zie je de HTML code voor ons menu waarin we linkjes hebben naar kopjes in onze site. 
 
 ```
@@ -171,6 +172,7 @@ Hier onder zie je de HTML code voor ons menu waarin we linkjes hebben naar kopje
 ```
 
 **CSS**
+
 Hier onder zie je de CSS code voor de opmaak van ons menu. 
 ```
 
