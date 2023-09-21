@@ -65,6 +65,7 @@ Na onze testfase hebben we nog eens goed gekeken naar onze website, kijken of al
 
 '
 @media only screen and (max-width: 600px) {
+@media only screen and (max-width: 600px) {
     
     article section.image img {
         width: 100%;
@@ -77,6 +78,7 @@ Na onze testfase hebben we nog eens goed gekeken naar onze website, kijken of al
         position: relative;
         text-align: center;
     }
+}
 }
 '
 
