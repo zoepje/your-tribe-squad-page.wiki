@@ -11,7 +11,7 @@ Linkje naar onze website:
 
 ## Development-lifecycle
 Voor ons opdracht zijn we meerdere keren door de development-lifecycle gegaan. Je ziet in onze Wiki:
-* Schetsen
+* [Schetsen](https://github.com/zoepje/your-tribe-squad-page/wiki/Your-Tribe-%E2%80%90-Squad-page#%EF%B8%8F-schetsen)
 * Testen
 * Issues
 * Analyseren
