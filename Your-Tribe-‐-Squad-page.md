@@ -257,7 +257,7 @@ Het menu hebben we op een andere plek in onze mobile versie dit doen we aan de h
 ### Articles
 **HTML**
 
-Hier onder zie je hoe we perpersoon een article hebben aangemaakt met daar in secties.
+Hier onder zie je hoe we per persoon een article hebben aangemaakt met daar in secties.
 ```
 
                 <article>
@@ -280,7 +280,7 @@ Hier onder zie je hoe we perpersoon een article hebben aangemaakt met daar in se
 ```
 **CSS**
 
-Hier onder zie je hoe we de layout van de artikelen hebben gemaakt in CSS
+Hieronder zie je hoe we de layout van de artikelen hebben gemaakt in CSS.
 ```
 
 article {
@@ -319,7 +319,7 @@ article section a.button {
 }
 
 
-/* wanneer je over de button hoverd wordt hij wit met zwarte text*/
+/* wanneer je over de button hovert wordt hij wit met zwarte text*/
 article section a.button:hover {
     background: white;
     color: black;
@@ -329,7 +329,7 @@ article section a.button:hover {
 
 ```
 
-Hier onder zie je hoe we ervoor hebben gezorgt dat de odd articles een omgedaaide layout hebben.
+Hier onder zie je hoe we ervoor hebben gezorgd hebben dat de odd articles een omgedraaide layout hebben.
 
 ```
 
@@ -351,14 +351,14 @@ Hier onder zie je hoe we ervoor hebben gezorgt dat de odd articles een omgedaaid
 
 ```
 
-Hier onder hebben we een media query gebruikt om de layout te veranderen op mobile versie
+Hieronder hebben we een media query gebruikt om de layout te veranderen op mobile versie
 ```
 
 @media only screen and (max-width: 600px) {
     article {
         padding: 1em;
         display: flex;
-        flex-direction: column; /*zort ervoor dat de image en section onderelkaar komen te staan in de article*/
+        flex-direction: column; /*zorgt ervoor dat de image en section onder elkaar komen te staan in de article*/
         height: auto;
         align-items: center;
     }
@@ -381,7 +381,7 @@ Hier onder hebben we een media query gebruikt om de layout te veranderen op mobi
         pointer-events: none;
     }
     
-    /* maakt de button smalller en centreert het */
+    /* maakt de button smaller en centreert het */
     article section a.button {
         position: relative;
         top: 1em;
@@ -403,7 +403,7 @@ Hier onder hebben we een media query gebruikt om de layout te veranderen op mobi
 ```
 
 ### Darkmode
-We hebben met een media querie in css een darkmode gemaakt die luistert naar de preferance van het apperaat.
+We hebben met een media query in css een dark-mode gemaakt die luistert naar de preferences van het apparaat.
 ```
 
 @media (prefers-color-scheme: dark) {
@@ -444,8 +444,8 @@ We hebben met een media querie in css een darkmode gemaakt die luistert naar de 
 ```
 
 ## Integreren
-na meerdere keren de development cyclus toegepast te hebben zijn we eindelijk op ons eindresultaat aangekomen. 
-Hierbij met trots ons eindproduct: https://zoepje.github.io/your-tribe-squad-page/
+Na meerdere keren de development cyclus toegepast te hebben zijn we eindelijk op ons eindresultaat aangekomen. 
+Hierbij met trots ons eindproduct: [https://zoepje.github.io/your-tribe-squad-page/](https://zoepje.github.io/your-tribe-squad-page/)
 
 
 ## Reflectie
@@ -457,3 +457,6 @@ Na onze kampvuur sessie heb ik meer de code die ik heb geschreven gaan uitleggen
 Na deze laatste 2 weken ben ik blij met het eindresultaat wat ik samen met mijn team behaald heb.
 Aan het begin van het project hadden we punten opgeschreven waar we aan wilde werken. Persoonlijk één van de punten voor mij was communicatie en ik ben blij dat ik aan het einde goed heb kunnen samenwerken met het team om dit eindproduct te maken. 
 Dit is ook terug te zien in mijn reflectie tijdens onze kampvuur sessie. 
+
+
+### Larissa
