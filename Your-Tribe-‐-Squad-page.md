@@ -63,7 +63,8 @@ We hebben onze website getest en daaruit kwam dat onze site niet goed werkt voor
 ### Analyse
 Na onze testfase hebben we nog eens goed gekeken naar onze website, kijken of alles werkt, kunnen we nog wat verbeteren? Responsive was dus een puntje dat bleek uit de testfase, dus hebben dit opgelost d.m.v. media query hieronder zie je een klein voorbeeld:
 
-'
+```
+
 @media only screen and (max-width: 600px) {
     
     article section.image img {
@@ -78,7 +79,8 @@ Na onze testfase hebben we nog eens goed gekeken naar onze website, kijken of al
         text-align: center;
     }
 }
-'
+
+```
 
 ### ✏️📱 Breakdown schets Mobiel
 <img width="760" alt="Screenshot 2023-09-13 at 11 04 39 AM" src="https://github.com/Lmikkers/your-tribe-squad-page/assets/144004461/2a0b7e16-f906-4d2d-8e07-ebef63291c48">
@@ -133,8 +135,13 @@ We hebben een paar hovers in onze code toegevoegd, die hebben we hieronder uitge
 <img width="660" alt="image" src="https://github.com/zoepje/your-tribe-squad-page/assets/94455811/f9a96688-bdc3-4402-aa04-517bf7eff712">
 
 ## Bouwen
-` <nav class="menu">
-      <ul>
+**HTML**
+Hier onder zie je de HTML code voor ons menu waarin we linkjes hebben naar kopjes in onze site. 
+
+```
+
+            <nav class="menu">
+                <ul>
                     <a href="#">
                         <h2>Menu</h2>
                     </a>
@@ -159,5 +166,104 @@ We hebben een paar hovers in onze code toegevoegd, die hebben we hieronder uitge
                     </li>
                     </ul>
                 </ul>
-            </nav>`
-           
+            </nav>
+
+```
+
+**CSS**
+Hier onder zie je de CSS code voor de opmaak van ons menu. 
+```
+
+/*------------------------nav--------------------------*/
+nav ul{
+    list-style: none; /* zodat er geen bullitpoints voor zitten */
+}
+
+
+.menu{
+    width: 20vw;
+    z-index: 2;
+    background: #007379;
+    text-align: left;
+    position: fixed; /* zorgt ervoor dat als je scrolt het menu op dezelfde plek van je scherm blijft staan */
+    top: 0;
+    transition: 1s;
+}
+
+
+.menu h2{
+    text-align:center;
+    color:beige;
+}
+
+
+.menu a{
+    display: block;
+    margin-left: 1em;
+    margin-top: 1em;
+    color:beige;
+    text-decoration: none; /* zorgt ervoor dat er geen streep onderstaat */
+}
+
+
+nav ul ul {
+        display: none; /*zorgt ervoor dat de lijst is ingeklapt*/
+        position: absolute;
+    background: #007379b2;
+    width:20vw;
+}
+
+
+nav ul:hover ul {
+    display: block; /*zorgt ervoor dat de lijst is uitgeklapt*/
+}
+/*------------------------nav--------------------------*/
+
+```
+
+Het menu hebben we op een andere plek in onze mobile versie dit doen we aan de hand van deze media query.
+```
+
+@media only screen and (max-width: 600px) {
+    nav{
+        width: 120px;
+    }
+
+
+    /* Menu naar rechts boven verplaatsen */
+    .menu{
+        text-align: left;
+        position: fixed;
+        right: 0;
+        width: 120px;
+        background: #00737900;
+    }
+
+
+    .menu h2 {
+        color:#400000;
+    }
+
+
+    nav ul ul{
+        width: 120px;
+    }
+}
+
+```
+
+Het menu verandert van kleur met darkmode, dit hebben we gedaan met behulp van deze media query.
+```
+
+@media (prefers-color-scheme: dark) {
+    .menu{
+        background: #8800c88a;
+    }
+
+
+    nav ul ul{
+        background: #8800c88a;
+    }
+}
+
+```
