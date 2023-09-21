@@ -35,11 +35,13 @@ We hebben onze 8 schetsen vergeleken en hebben daarvan eentje gekozen wat ons go
 <img width="360" src="https://github.com/Lmikkers/your-tribe-squad-page/assets/94455811/ccebf65f-8172-464e-8a84-225ad0ee71aa">
 <img width="360" src="https://github.com/Lmikkers/your-tribe-squad-page/assets/94455811/c5e4ee18-f9d3-4d29-b468-33cc8e1dfe68">
 
-## ✏️💻Breakdown schets
+## ✏️💻 Breakdown schets
 <img width="360" src="https://github.com/Lmikkers/your-tribe-squad-page/assets/94455811/91a3f39f-1aec-46fe-a059-763d0d9cdcbc">
 <img width="360" src="https://github.com/Lmikkers/your-tribe-squad-page/assets/94455811/3924bef0-9fe7-4951-805b-f199cac1ac46">
 <img width="360" src="https://github.com/Lmikkers/your-tribe-squad-page/assets/94455811/21f54b87-494a-4fec-af32-2bf47ee27c81">
 
+## 💻📱 Testfase
+We hebben onze website getest en toen kwamen we erachter dat onze site niet goed werkt voor mobiel, we moesten de site nog responsive maken. Na onze testfase zijn we begonnen aan het maken van een breakdown schets voor mobiel. Hierdoor kregen we een beter beeld hoe we dit in de code kunnen verwerken.
 
 ## ✏️📱 Breakdown schets Mobiel
 <img width="760" alt="Screenshot 2023-09-13 at 11 04 39 AM" src="https://github.com/Lmikkers/your-tribe-squad-page/assets/144004461/2a0b7e16-f906-4d2d-8e07-ebef63291c48">
@@ -80,7 +82,7 @@ Larissa:
 Wat beter bereikbaar zijn en communiceren dat je ziek bent.
 
 
-##  Breakdown schets met CSS pseudo-code
+## 🖍️📓 Breakdown schets met CSS pseudo-code
 We hebben een paar hovers in onze code toegevoegd, die hebben we hieronder uitgewerkt d.m.v. een breakdown schets te maken.
 
 <img width="660" alt="image" src="https://github.com/zoepje/your-tribe-squad-page/assets/94455811/f9a96688-bdc3-4402-aa04-517bf7eff712">
