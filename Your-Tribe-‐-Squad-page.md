@@ -443,6 +443,10 @@ We hebben met een media querie in css een darkmode gemaakt die luistert naar de 
 
 ```
 
+## Integreren
+na meerdere keren de cyclus toegepast te hebben zijn we eindelijk op ons eindresultaat aangekomen. 
+Hierbij met trots ons eindproduct: https://zoepje.github.io/your-tribe-squad-page/
+
 
 ## Reflectie
 ### Zoë 
