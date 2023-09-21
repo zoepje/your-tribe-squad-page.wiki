@@ -41,7 +41,7 @@ We hebben onze 8 schetsen vergeleken en hebben daarvan eentje gekozen wat ons go
 <img width="360" src="https://github.com/Lmikkers/your-tribe-squad-page/assets/94455811/21f54b87-494a-4fec-af32-2bf47ee27c81">
 
 ## 💻📱 Testfase
-We hebben onze website getest en toen kwamen we erachter dat onze site niet goed werkt voor mobiel, we moesten de site nog responsive maken. Na onze testfase zijn we begonnen aan het maken van een breakdown schets voor mobiel. Hierdoor kregen we een beter beeld hoe we dit in de code kunnen verwerken.
+We hebben onze website getest en daaruit kwam dat onze site niet goed werkt voor mobiel. We moesten de site nog responsive maken. Na onze testfase zijn we begonnen met het maken van een breakdown schets voor mobiel. Hierdoor kregen we een beter beeld hoe we dit in de code kunnen verwerken.
 
 ## ✏️📱 Breakdown schets Mobiel
 <img width="760" alt="Screenshot 2023-09-13 at 11 04 39 AM" src="https://github.com/Lmikkers/your-tribe-squad-page/assets/144004461/2a0b7e16-f906-4d2d-8e07-ebef63291c48">
