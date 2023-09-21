@@ -460,3 +460,6 @@ Dit is ook terug te zien in mijn reflectie tijdens onze kampvuur sessie.
 
 
 ### Larissa
+Ik ben erg blij dat we als team met succes hebben samengewerkt om een functionele website te ontwikkelen. We hebben de taken efficiënt verdeeld en iedereen heeft zich eraan gehouden. In het begin was het wat uitdagend om gelijktijdig te coderen, maar uiteindelijk hebben we dit opgelost door de taken goed te verdelen en om branches aan te maken in GitHub, waardoor we te gelijk konden werken.
+
+Een leerpunt voor mij is om gelijk aan mijn team te melden wanneer ik ziek ben, zodat zij hiervan op de hoogte zijn en er rekening mee kunnen houden. Op het gebied van communicatie zie ik ruimte voor verbetering, en neem ik dit zeker mee in mijn toekomstige projecten.
