@@ -132,4 +132,32 @@ We hebben een paar hovers in onze code toegevoegd, die hebben we hieronder uitge
 
 <img width="660" alt="image" src="https://github.com/zoepje/your-tribe-squad-page/assets/94455811/f9a96688-bdc3-4402-aa04-517bf7eff712">
 
-
+## Bouwen
+` <nav class="menu">
+      <ul>
+                    <a href="#">
+                        <h2>Menu</h2>
+                    </a>
+                    <ul>
+                    <li>
+                        <a href="#pokemongo">Pokemon Go Squad</a>
+                    </li>
+                    <li>
+                        <a href="#gokverslaafd">Gokverslaafd</a>
+                    </li>
+                    <li>
+                        <a href="#mjss">Mjss</a>
+                    </li>
+                    <li>
+                        <a href="#pixelcrafters">Pixel crafters</a>
+                    </li>
+                    <li>
+                        <a href="#rumokaya">RuMoKaYa</a>
+                    </li>
+                    <li>
+                        <a href="#slay">Slay</a>
+                    </li>
+                    </ul>
+                </ul>
+            </nav>`
+           
