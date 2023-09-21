@@ -16,7 +16,9 @@ Met ons team hebben we een teamcanvas ingevuld, we hebben daarbij gekeken naar w
 ## 🎨 Inspiratie zoeken
 Hieronder zie je verschillende beelden van inspiratie die we hebben gevonden:
 
-<img width="760" src="https://github.com/zoepje/your-tribe-squad-page/assets/94455811/a74ea13a-21fb-4df0-a291-f3706e736df1">
+<img width="360" src="https://github.com/zoepje/your-tribe-squad-page/assets/94455811/a74ea13a-21fb-4df0-a291-f3706e736df1">
+<img width="360" src="https://github.com/zoepje/your-tribe-squad-page/assets/94455811/8fc2c254-d38d-4488-8237-4b507789b81c">
+
 
 ## 🖍️ Schetsen
 We hebben elk 8 schetsen gemaakt waar we verschillende manieren van een overzichtspagina laten zien.
