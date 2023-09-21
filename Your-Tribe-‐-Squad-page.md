@@ -451,5 +451,5 @@ Na onze kampvuur sessie heb ik meer de code die ik heb geschreven gaan uitleggen
 
 ### Seijno
 Na deze laatste 2 weken ben ik blij met het eindresultaat wat ik samen met mijn team behaald heb.
-Aan het begin van het project hadden we punten opgeschreven waar we aan wilde werken persoonlijk, één van de punten voor mij was communicatie en ik ben blij dat ik aan het einde goed heb kunnen samenwerken met het team om dit eindproduct te maken. 
+Aan het begin van het project hadden we punten opgeschreven waar we aan wilde werken. Persoonlijk één van de punten voor mij was communicatie en ik ben blij dat ik aan het einde goed heb kunnen samenwerken met het team om dit eindproduct te maken. 
 Dit is ook terug te zien in mijn reflectie tijdens onze kampvuur sessie. 
