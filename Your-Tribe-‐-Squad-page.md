@@ -73,5 +73,7 @@ Larissa:
 Wat beter bereikbaar zijn en communiceren dat je ziek bent.
 
 
-##
+##  Breakdown schets met CSS pseudo-code
+<img width="760" alt="image" src="https://github.com/zoepje/your-tribe-squad-page/assets/94455811/f9a96688-bdc3-4402-aa04-517bf7eff712">
+
 
