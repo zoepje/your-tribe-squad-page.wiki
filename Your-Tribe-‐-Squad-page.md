@@ -1,4 +1,12 @@
-Linkje naar onze Squad page: [https://zoepje.github.io/your-tribe-squad-page](https://zoepje.github.io/your-tribe-squad-page)
+# Squad page: PGS
+Seijno, Zoë en Larissa | AD FDND | 2023
+
+***
+
+**Welkom** bij onze Squad Page Wiki! In onze Wiki zie je hoe wij tot ons eindproduct zijn gekomen. 
+
+Linkje naar onze website:
+[https://zoepje.github.io/your-tribe-squad-page](https://zoepje.github.io/your-tribe-squad-page)
 
 ## 👥 Team canvas
 Met ons team hebben we een teamcanvas ingevuld, we hebben daarbij gekeken naar wat wij belangrijk vinden en wat we willen bereiken.
