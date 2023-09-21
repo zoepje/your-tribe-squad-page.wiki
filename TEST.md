@@ -1,15 +1,105 @@
+# Squad page: PGS
 Seijno, Zoë en Larissa | AD FDND | 2023
 
-Welkom bij onze Wiki over your tribe squad page!
+***
 
-**Vind je weg door onze Wiki**
+**Welkom** bij onze Squad Page Wiki! In onze Wiki zie je hoe wij tot ons eindproduct zijn gekomen. 
 
-* 📖 [Analyseren]()
-* 🖌️ [Ontwerpen]()
-* 🖌️ [Bouwen]()
-* 🖌️ [Integreren]()
+Linkje naar onze website:
+[https://zoepje.github.io/your-tribe-squad-page](https://zoepje.github.io/your-tribe-squad-page)
+
+## 👥 Team canvas
+Met ons team hebben we een teamcanvas ingevuld, we hebben daarbij gekeken naar wat wij belangrijk vinden en wat we willen bereiken.
+
+<img width="760" src="https://github.com/Lmikkers/your-tribe-squad-page/assets/94455811/b4b350e7-0fa7-419d-80c1-bf0ed99f125a">
+
+## 🎨 Inspiratie zoeken
+Hieronder zie je verschillende beelden van inspiratie die we hebben gevonden. We hebben veel inspiratie gevonden van Pinterest. 
+
+<img width="760" src="https://github.com/zoepje/your-tribe-squad-page/assets/94455811/a74ea13a-21fb-4df0-a291-f3706e736df1">
+<img width="760" src="https://github.com/zoepje/your-tribe-squad-page/assets/94455811/8fc2c254-d38d-4488-8237-4b507789b81c">
+
+
+## 🖍️ Schetsen
+We hebben elk 8 schetsen gemaakt waar we verschillende manieren van een overzichtspagina laten zien.
+
+**Zoë** 
+<img width="760" alt="Zoe" src="https://github.com/Lmikkers/your-tribe-squad-page/assets/144004461/3f17dd55-d45c-4707-ac46-3d970b026fa0">
+
+
+**Larissa** 
+<img width="760" alt="Larissa" src="https://github.com/Lmikkers/your-tribe-squad-page/assets/94455811/d4103cbc-e0d6-400a-8fda-fbfe763f5b1e">
+
+**Seijno**
+<img width="760" alt="Seijno" src="https://github.com/zoepje/your-tribe-squad-page/assets/94455811/41d3ac97-2eec-4a60-92d6-099d48f3a389">
 
 
 
+### ✏️💻Gezamenlijke schetsen
+We hebben onze 8 schetsen vergeleken en hebben daarvan eentje gekozen wat ons goed lijkt als globaal ontwerp. Hieronder zie je verschillende ontwerpen van ons die we daarop hebben gebaseerd. 
+
+<img width="360" src="https://github.com/Lmikkers/your-tribe-squad-page/assets/94455811/955d179e-6ce6-4f01-b1c8-bf0d3ed1ceef">
+<img width="360" src="https://github.com/Lmikkers/your-tribe-squad-page/assets/94455811/ccebf65f-8172-464e-8a84-225ad0ee71aa">
+<img width="360" src="https://github.com/Lmikkers/your-tribe-squad-page/assets/94455811/c5e4ee18-f9d3-4d29-b468-33cc8e1dfe68">
+
+### ✏️💻 Breakdown schets
+<img width="360" src="https://github.com/Lmikkers/your-tribe-squad-page/assets/94455811/91a3f39f-1aec-46fe-a059-763d0d9cdcbc">
+<img width="360" src="https://github.com/Lmikkers/your-tribe-squad-page/assets/94455811/3924bef0-9fe7-4951-805b-f199cac1ac46">
+<img width="360" src="https://github.com/Lmikkers/your-tribe-squad-page/assets/94455811/21f54b87-494a-4fec-af32-2bf47ee27c81">
+
+## 💻📱 Testfase
+We hebben onze website getest en daaruit kwam dat onze site niet goed werkt voor mobiel. We moesten de site nog responsive maken. Na onze testfase zijn we begonnen met het maken van een breakdown schets voor mobiel. Hierdoor kregen we een beter beeld hoe we dit in de code kunnen verwerken.
+
+### ✏️📱 Breakdown schets Mobiel
+<img width="760" alt="Screenshot 2023-09-13 at 11 04 39 AM" src="https://github.com/Lmikkers/your-tribe-squad-page/assets/144004461/2a0b7e16-f906-4d2d-8e07-ebef63291c48">
+
+
+## 🔥 Kampvuur reflectie
+Met onze squad hebben we een kampvuur sessie gehouden, samen terug gekeken op ons gedrag, ervaringen en ons werk. Daarbij hebben we elkaar ook feedback gegeven.
+
+### Ronde 1: Teamvragen
+**1. Hoe ging de samenwerking?**
+Onze samenwerking liep voorspoedig, we werkten goed samen en overlegde veel en daardoor verbeterde we ons zelf en ons werk.
+
+**2. Hebben we de doelen behaald die in ons teamcanvas staan?**
+Onze doelen van ons teamcanvas waren: Samenwerken in een team en een mooie en werkende website maken. We hebben beide doelen behaald. De website werkt en ziet er redelijk goed uit, alleen zijn wij als squad nog niet zo goed in designen. We gaan nog een keer kijken naar ons design en kijken we hoe we ons design kunnen verbeteren.
+
+3. Wat zouden we de volgende keer beter willen doen als team?
+Eerst een mobiel design maken en daarmee beginnen met coderen, dit zodat het responsive maken van de website makkelijker wordt. En we hielden ons te strak aan ons eerste design, we kunnen de volgende keer beter iteratief werken. 
+
+### Ronde 2: Feedback aan teamleden
+1. Wat ging er goed?
+
+Sijno:
+Overlegd en communiceert fijn en houd rekening met de teamgenoten. Kan goed met feedback omgaan en verwerkt dit dan ook goed. Fijn om mee samen te werken.
+
+Zoë:
+Neemt goed de leidende rol en communiceert daarbij erg fijn, ook geeft Zoë erg fijne feedback en kijkt ze waar iedereen mee bezig is.
+
+Larissa:
+Doet der taken goed, zoals de Wiki bijhouden. Larissa had zelf ook een design gemaakt toen ze ziek was en daar konden wij als team wat puntjes van pakken voor de squad page.
+
+2. Wat kan er beter?
+
+Sijno:
+Kan wat meer uitleg geven bij zijn code, comments.
+
+Zoë:
+Meer uitleg bij de code geven, comments erbij zetten. En eerder beginnen met documenteren.
+
+Larissa:
+Wat beter bereikbaar zijn en communiceren dat je ziek bent.
+
+
+## Issues
+Hieronder zie je de issues die we hebben gekregen van de 2e jaars, we hebben deze issues verwerkt en daarna afgesloten (closed). De script issues hebben we verwerkt, alleen daarna hebben wij besloten om geen Javascript te gebruiken.
+
+<img width="660" alt="image" src="https://github.com/zoepje/your-tribe-squad-page/assets/94455811/3ecfc3d7-d9a4-490a-8760-c4106fdbd91f">
+
+
+## 🖍️📓 Breakdown schets met CSS pseudo-code
+We hebben een paar hovers in onze code toegevoegd, die hebben we hieronder uitgewerkt d.m.v. een breakdown schets te maken.
+
+<img width="660" alt="image" src="https://github.com/zoepje/your-tribe-squad-page/assets/94455811/f9a96688-bdc3-4402-aa04-517bf7eff712">
 
 
