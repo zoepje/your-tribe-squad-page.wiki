@@ -8,6 +8,16 @@ Seijno, Zoë en Larissa | AD FDND | 2023
 Linkje naar onze website:
 [https://zoepje.github.io/your-tribe-squad-page](https://zoepje.github.io/your-tribe-squad-page)
 
+
+## Development-lifecycle
+Voor ons opdracht zijn we meerdere keren door de development-lifecycle gegaan. Je ziet in onze Wiki:
+* Schetsen
+* Testen
+* Issues
+* Analyseren
+* Bouwen
+* Integreren
+
 ## 👥 Team canvas
 Met ons team hebben we een teamcanvas ingevuld, we hebben daarbij gekeken naar wat wij belangrijk vinden en wat we willen bereiken.
 
