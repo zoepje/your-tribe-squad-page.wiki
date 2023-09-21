@@ -69,6 +69,7 @@ Eerst een mobiel design maken en daarmee beginnen met coderen, dit zodat het res
 
 ### Ronde 2: Feedback aan teamleden
 1. Wat ging er goed?
+
 Sijno:
 Overlegd en communiceert fijn en houd rekening met de teamgenoten. Kan goed met feedback omgaan en verwerkt dit dan ook goed. Fijn om mee samen te werken.
 
@@ -79,6 +80,7 @@ Larissa:
 Doet der taken goed, zoals de Wiki bijhouden. Larissa had zelf ook een design gemaakt toen ze ziek was en daar konden wij als team wat puntjes van pakken voor de squad page.
 
 2. Wat kan er beter?
+
 Sijno:
 Kan wat meer uitleg geven bij zijn code, comments.
 
@@ -87,6 +89,12 @@ Meer uitleg bij de code geven, comments erbij zetten. En eerder beginnen met doc
 
 Larissa:
 Wat beter bereikbaar zijn en communiceren dat je ziek bent.
+
+
+## Issues
+Hieronder zie je de issues die we hebben gekregen van de 2e jaars, we hebben deze issues verwerkt en daarna afgesloten (closed). De script issues hebben we verwerkt, alleen daarna hebben wij besloten om geen Javascript te gebruiken.
+
+<img width="660" alt="image" src="https://github.com/zoepje/your-tribe-squad-page/assets/94455811/3ecfc3d7-d9a4-490a-8760-c4106fdbd91f">
 
 
 ## 🖍️📓 Breakdown schets met CSS pseudo-code
