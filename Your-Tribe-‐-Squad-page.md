@@ -16,7 +16,7 @@ Voor ons opdracht zijn we door de development-lifecycle gegaan. Je ziet in onze 
 * [Issues](https://github.com/zoepje/your-tribe-squad-page/wiki/Your-Tribe-%E2%80%90-Squad-page#issues)
 * [Analyseren](https://github.com/zoepje/your-tribe-squad-page/wiki/Your-Tribe-%E2%80%90-Squad-page#analyse)
 * [Bouwen](https://github.com/zoepje/your-tribe-squad-page/wiki/Your-Tribe-%E2%80%90-Squad-page#bouwen)
-* Integreren
+* [Integreren] (https://github.com/zoepje/your-tribe-squad-page/wiki/Your-Tribe-%E2%80%90-Squad-page#integreren)
 
 ## 👥 Team canvas
 Met ons team hebben we een teamcanvas ingevuld, we hebben daarbij gekeken naar wat wij belangrijk vinden en wat we willen bereiken.
