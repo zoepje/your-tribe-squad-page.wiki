@@ -444,7 +444,7 @@ We hebben met een media querie in css een darkmode gemaakt die luistert naar de 
 ```
 
 
-## Reflextie
+## Reflectie
 ### Zoë 
 Ik ben zeer blij met ons resultaat. We hebben onze doelen behaald en iedereen heeft zich goed aan de taken gehouden.
 Na onze kampvuur sessie heb ik meer de code die ik heb geschreven gaan uitleggen in commends. Ook ben ik meer gaan documenteren wat we allemaal aan het doen zijn. 
