@@ -450,7 +450,7 @@ Hierbij met trots ons eindproduct: [https://zoepje.github.io/your-tribe-squad-pa
 
 ## Reflectie
 ### Zoë 
-Ik ben zeer blij met ons resultaat. We hebben onze doelen behaald en iedereen heeft zich goed aan de taken gehouden.
+Ik ben zeer blij met ons eindresultaat. We hebben onze doelen, om goed samen te werken en een mooie en werkende website, behaald en iedereen heeft zich goed aan hun taken gehouden.
 Na onze kampvuur sessie heb ik meer de code die ik heb geschreven gaan uitleggen in commends. Ook ben ik meer gaan documenteren wat we allemaal aan het doen zijn. 
 
 ### Seijno
